@@ -52,3 +52,27 @@ The analysis also examines five movies the model classified incorrectly.
 - `feature_importance.csv` - model feature importance values
 - `movie_rating_confusion_matrix.png` - confusion matrix
 - `movie_rating_feature_importance.png` - feature importance visualization
+
+  ## Final Project Extension
+
+This repository was extended for the INST414 final project.
+
+The original Module 5 analysis used supervised learning to predict whether a movie would receive an IMDb rating of at least 7.0 using metadata such as year, runtime, vote count, and genre.
+
+For the final project, I added a second course method: dimensionality reduction using Truncated SVD on a movie-by-actor matrix.
+
+The final analysis compares:
+
+- Majority-class baseline
+- Metadata-only decision tree
+- Cast-SVD-only decision tree
+- Metadata + cast-SVD decision tree
+
+The main result was that adding 50 SVD cast components improved high-rated movie recall from 43.2% to 45.7% and F1 score from 52.9% to 54.7%. Cast information alone performed poorly, suggesting that cast structure is useful as a supplemental signal rather than a replacement for standard movie metadata.
+
+### Final Project Files
+
+- `INST414_Final_Project_Movie_Rating_Cast_SVD.ipynb`
+- `final_model_comparison.csv`
+- `final_svd_sensitivity.csv`
+- Final project figures
